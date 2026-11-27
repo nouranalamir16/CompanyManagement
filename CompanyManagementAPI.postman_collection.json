@@ -1,0 +1,1564 @@
+{
+  "info": {
+    "_postman_id": "5f6cbedf-b0c0-4000-ada7-7fd511290c63",
+    "name": "CompanyManagementAPI",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52311677",
+    "_collection_link": "https://go.postman.co/collection/52311677-5f6cbedf-b0c0-4000-ada7-7fd511290c63?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "https://localhost:44360/api/departments",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/departments",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/departments/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/1/employees/5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/departments/1/employees/5",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "1",
+            "employees",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/1/employees/5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/departments/1/employees/5",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "1",
+            "employees",
+            "5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/1/employees/1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/departments/1/employees/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "1",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/1/employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/departments/1/employees",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "1",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/3",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/2",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/search/nouran",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/search/nouran",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "search",
+            "nouran"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/filter?departmentId=2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/filter?departmentId=2",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "filter"
+          ],
+          "query": [
+            {
+              "key": "departmentId",
+              "value": "2"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/3",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/search/nouran",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/search/nouran",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "search",
+            "nouran"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/filter?departmentId=2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/filter?departmentId=2",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "filter"
+          ],
+          "query": [
+            {
+              "key": "departmentId",
+              "value": "2"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/filter?departmentId=1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/filter?departmentId=1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "filter"
+          ],
+          "query": [
+            {
+              "key": "departmentId",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/salary/10000",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/salary/10000",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "salary",
+            "10000"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/salary/100000",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/salary/100000",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "salary",
+            "100000"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/salary/99",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/salary/99",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "salary",
+            "99"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/habiba",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/habiba",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "habiba"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/salary/20003",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees/salary/20003",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "salary",
+            "20003"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees?pageNumber=1&pageSize=1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees?pageNumber=1&pageSize=1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees"
+          ],
+          "query": [
+            {
+              "key": "pageNumber",
+              "value": "1"
+            },
+            {
+              "key": "pageSize",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees?pageNumber=1&pageSize=4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees?pageNumber=1&pageSize=4",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees"
+          ],
+          "query": [
+            {
+              "key": "pageNumber",
+              "value": "1"
+            },
+            {
+              "key": "pageSize",
+              "value": "4"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees?sortDescending",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees?sortDescending",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees"
+          ],
+          "query": [
+            {
+              "key": "sortDescending",
+              "value": null
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees?sortDescending=true",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:44360/api/employees?sortDescending=true",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees"
+          ],
+          "query": [
+            {
+              "key": "sortDescending",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"CS\",\r\n    \"description\": \"Computer Science\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/2",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"CS\",\r\n    \"description\": \"Computer Science\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/2",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employee/2",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"CS\",\r\n    \"description\": \"Computer Science\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employee/2",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employee",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/department/2",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"CS\",\r\n    \"description\": \"Computer Science\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/department/2",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "department",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/department/1",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"CS\",\r\n    \"description\": \"Computer Science\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/department/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "department",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/department/1",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/department/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "department",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/1",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/1",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/4",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/4",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/3",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/3",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/search",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees/search",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "search"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/search/ahmed",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees/search/ahmed",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "search",
+            "ahmed"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/search/ahm",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees/search/ahm",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "search",
+            "ahm"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/search/noname",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees/search/noname",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "search",
+            "noname"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/filter",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees/filter",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "filter"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/filter?departmentId=1&minSalary=20004&MaxSalary=100000",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees/filter?departmentId=1&minSalary=20004&MaxSalary=100000",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "filter"
+          ],
+          "query": [
+            {
+              "key": "departmentId",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "minSalary",
+              "value": "20004",
+              "type": "text"
+            },
+            {
+              "key": "MaxSalary",
+              "value": "100000",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/pageNumber=1&pageSize=1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees/pageNumber=1&pageSize=1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "pageNumber=1&pageSize=1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/2/employees/1",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/2/employees/1",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "2",
+            "employees",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/salary/100000",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees/salary/100000",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "salary",
+            "100000"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees/salary/av",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees/salary/av",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees",
+            "salary",
+            "av"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"id\": 1,\r\n    \"name\": \"SWE\",\r\n    \"description\": \"Software Engineer\",\r\n    \"location\": \"Alex\",\r\n    \"createdAt\": \"2026-11-17T10:30:00\",\r\n    \"employees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"fullName\": \"Test Employee\",\r\n    \"email\": \"wrong-email\",\r\n    \"salary\": 5000,\r\n    \"hireDate\": \"2026-11-17T10:00:00\",\r\n    \"departmentId\": 1\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/employees",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"fullName\": \"Test Employee\",\r\n    \"email\": \"wrong-email\",\r\n    \"salary\": 5000,\r\n    \"email\": \"test3@gmail.com\",\r\n    \"hireDate\": \"2026-11-17T10:00:00\",\r\n    \"departmentId\": 1\r\n    \r\n\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/employees",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "employees"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/3",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"fullName\": \"Test2 Employee\",\r\n    \"salary\": 5000,\r\n    \"email\": \"test2@gmail.com\",\r\n    \"hireDate\": \"2026-11-17T10:00:00\",\r\n    \"departmentId\": 1\r\n    \r\n\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/3",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments/3",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"fullName\": \"Test2 Employee\",\r\n    \"salary\": 5000,\r\n    \"email\": \"test2@gmail.com\",\r\n    \"hireDate\": \"2026-11-17T10:00:00\",\r\n    \"departmentId\": 1\r\n    \r\n\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments/3",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://localhost:44360/api/departments",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"fullName\": \"Test2 Employee\",\r\n    \"salary\": 5000,\r\n    \"email\": \"test2@gmail.com\",\r\n    \"hireDate\": \"2026-11-17T10:00:00\",\r\n    \"departmentId\": 1\r\n    \r\n\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://localhost:44360/api/departments",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "44360",
+          "path": [
+            "api",
+            "departments"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
